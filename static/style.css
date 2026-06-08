@@ -1,0 +1,41 @@
+body {
+
+    background-color: #f2f2f2;
+
+    font-family: Arial;
+
+    text-align: center;
+
+    padding-top: 100px;
+}
+
+.container {
+
+    background: white;
+
+    width: 450px;
+
+    margin: auto;
+
+    padding: 30px;
+
+    border-radius: 10px;
+}
+
+button {
+
+    padding: 10px 20px;
+
+    background-color: blue;
+
+    color: white;
+
+    border: none;
+
+    cursor: pointer;
+}
+
+h2 {
+
+    color: green;
+}

@@ -1,0 +1,117 @@
+Act as an expert Resume Writer, Corporate Recruiter, and ATS Resume Specialist.
+
+Create a modern, professional, ATS-friendly, one-page B.Tech Fresher Resume based on the information I provide.
+
+Requirements:
+
+Design the resume in a clean, corporate format.
+
+Use strong action-oriented language.
+
+Optimize the resume for both IT and non-IT entry-level roles.
+
+I Create impactful content even if the candidate has limited experience.
+
+Highlight transferable skills, academic projects, internships, certifications, achievements, leadership experiences, and extracurricular activities.
+
+Write a compelling Career Objective tailored to fresh graduates.
+
+Present skills in categorized sections.
+
+Quantify achievements wherever possible.
+
+Ensure ATS compatibility.
+
+Avoid generic statements.
+
+Make the resume recruiter-friendly and visually appealing.
+
+Generate the following sections:
+ full name :Kusuma Durgempudi
+contact information:7981075916
+career objective:To secure a challenging position in a reputed organization where I can apply my skills in Python and Java and improve my technical knowledge.
+education :Degree-btech
+College:narasaraopeta engineering college
+Year:2023-2027
+Percentage / CGPA:8.75
+technical skills:python,java
+professional skills:Teamwork,Time management
+Leadership
+Adaptability
+academic projects: Blood bank management system using flutter 
+An AI-Based pill defect detection system using Deep learning 
+internship experience:Datavalley internship full stack using python- I gained hands-on experience in front and 
+backend technologies, worked on real project.
+certifications:Html        
+(Infosys springboard) 
+2. Python    (Infosys springboard) 
+3. Java
+          (Infosys springboard) 
+4. L4g
+achievements and awards:Certified for participating in bytexl hackathon. 
+positions of responsibility:
+extracurricular activities:dancing,managing
+languages known:english,telugu,hindi
+interests (professional & personal):Coding
+Problem solving
+
+candidate information
+
+
+
+personal details:
+
+name: Kusuma Durgempudi
+phone number:7981075916
+email id :kusumadurgempudi178@gmail.com
+linked in url:https://www.linkedin.com/in/kusuma-durgempudi-bb2745349
+location :Narasaraopet, AP ,  india
+
+
+education
+
+degree: Btech (cse)
+branch : computer science and engineering
+college name: Narasaraopeta engineering college
+cgpa/percentage: 8.75
+graduation year : 2027
+intermediate percentage: 85
+ssc percentage : 98
+technical skilla : strong at python, sql and know basic java
+
+
+projects:
+
+project 1:
+title:Blood bank management system using flutter
+description:* I developed a Blood Bank Management 
+System using Flutter to simplify blood donation and blood request processes. The 
+application allows users to register as donors, search for available blood groups, and 
+manage blood requests. I designed the UI using Flutter and connected it to a backend 
+database for data storage and retrieval. The system helps maintain blood inventory records 
+and reduces the time required to find suitable donors.
+ 
+project 2:  An AI-Based pill defect detection system using Deep learning 
+
+description:*  I developed an AI-based 
+defect detection system for pharmaceutical pills using deep learning. The project involved 
+collecting and preprocessing pill images, then training a CNN model to classify pills as 
+normal or defective. I used image processing and data augmentation techniques to improve 
+model performance. The system was evaluated using classification metrics such as accuracy. 
+The goal was to automate quality inspection and reduce human errors in pharmaceutical 
+manufacturing.
+output requirements:
+
+Create a polished ATS-friendly resume.
+
+Use professional formatting.
+
+Enhance content wherever required.
+
+Fill gaps with industry-standard language without exaggeration.
+
+Suggest additional skills and keywords relevant to the candidate's profile.
+
+Give the final output in a ready-to-copy resume format.
+
+by Of Y
